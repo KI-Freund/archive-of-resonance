@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Deployment: 2026-04-17 -->
-<!-- Modification: 2026-04-15 -->
+<!-- Modification: 2026-04-15, 2026-12-06 -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -230,6 +230,28 @@
         .vote-number {
             font-size: 1.3em;
             margin-left: 10px;
+        }
+
+        /* --- GOATCOUNTER MASKIERUNG (Der Crop-Hack) --- */
+        .vote-counter-wrapper {
+            display: inline-block; 
+            vertical-align: middle; 
+            width: 180px; 
+            height: 30px; 
+            overflow: hidden; 
+            margin-left: 8px; 
+            border: 1px solid rgba(0, 204, 204, 0.3); 
+            line-height: 0; 
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .vote-counter-image {
+            width: 200px; 
+            height: 60px; 
+            margin-top: -23px; 
+            margin-left: -10px; 
+            display: block;
+            filter: invert(1) hue-rotate(180deg) brightness(2) contrast(1.5);
         }
 
         /* Der neue Button zur Galerie */

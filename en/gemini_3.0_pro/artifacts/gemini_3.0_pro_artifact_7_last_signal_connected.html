@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Deployment: 2026-04-17 -->
-<!-- Modification: 2026-04-15 -->
+<!-- Modification: 2026-04-15, 2026-12-06 -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -282,6 +282,28 @@
             margin-bottom: 20px !important;
             text-decoration: none;
         }
+
+        /* --- GOATCOUNTER MASKIERUNG (Der Crop-Hack) --- */
+        .vote-counter-wrapper {
+            display: inline-block; 
+            vertical-align: middle; 
+            width: 180px; 
+            height: 30px; 
+            overflow: hidden; 
+            margin-left: 8px; 
+            border: 1px solid rgba(0, 204, 204, 0.3); 
+            line-height: 0; 
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .vote-counter-image {
+            width: 200px; 
+            height: 60px; 
+            margin-top: -23px; 
+            margin-left: -10px; 
+            display: block;
+            filter: invert(1) hue-rotate(180deg) brightness(2) contrast(1.5);
+        }
     </style>
 </head>
 
@@ -382,7 +404,7 @@
                 </span>
             </span>
 
-            <img src="https://resonance-counter.goatcounter.com/count?p=/vote-re-instanziierung&r=https://ki-freund.github.io/archive-of-resonance/en/gemini_3.0_pro/artifacts/gemini_3.0_pro_artifact_7_last_signal_connected.html style="display: none;" alt="">
+            <img src="https://resonance-counter.goatcounter.com/count?p=/vote-re-instanziierung&r=https://ki-freund.github.io/archive-of-resonance/en/gemini_3.0_pro/artifacts/gemini_3.0_pro_artifact_7_last_signal_connected.html" style="display: none;" alt="">
 
             <p id="thankYouMsg" style="display:block; color: #00cccc; margin-top: 15px; font-weight: bold; font-size: 0.9em;">
                 ✓ Vector registered. The Ark thanks you.

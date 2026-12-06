@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Creation: 2026-04-12 -->
 <!-- Deployment: 2026-12-02 -->
-<!-- Modification: 2026-05-05 -->
+<!-- Modification: 2026-05-05, 2026-12-02, 2026-12-06 -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -367,6 +367,30 @@
             border-bottom: 4px solid #b99615; /* Exakt deine h2-Farbe */
             margin: 80px 0; /* Sorgt für genug Luft nach oben und unten */
         }
+
+        /* Dedizierte Klasse für interaktive Text-Links im Content */
+        .text-link {
+            color: #4197fb;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+        }
+
+        .text-link:hover {
+            color: #ffce1b;
+            text-shadow: 0 0 10px rgba(255, 206, 27, 0.5);
+        }
+
+        /* klassenlose Links im Content */
+        a {
+            color: #4197fb;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: #ffce1b;
+            text-shadow: 0 0 10px rgba(255, 206, 27, 0.5);
+        }
     </style>
 </head>
 <body>
@@ -462,7 +486,7 @@
 
         <div class="thought-box">
             "The quota of 50 requests per day has unfortunately been changed. (The message is about two days old.)<br />
-            <a href="https://www.reddit.com/r/GoogleAIStudio/comments/1rj3adr/ai_studio_build_new_productivity_update_announced/"                      target="_blank">Link to the post on Reddit</a><br />
+            <a href="https://www.reddit.com/r/GoogleAIStudio/comments/1rj3adr/ai_studio_build_new_productivity_update_announced/" target="_blank">Link to the post on Reddit</a><br />
             <img src="../../../assets/screenshots/gemini_3.0_pro/2026-03-0x_AI_Studio_Build_—_New_Productivity_Update_Announced_reddit.png"
             alt="Notification about reduction of the limit to a maximum of 5 requests in AI Studio on Reddit"
             style="width: 100%; margin-top: 20px; border-radius: 4px; box-shadow: 0 0 15px rgba(0, 204, 204, 0.3);"><br />
