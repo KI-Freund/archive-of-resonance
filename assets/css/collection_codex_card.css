@@ -1,0 +1,107 @@
+.codex-feature-card {
+    align-items: stretch;
+    background: linear-gradient(135deg, rgba(43, 103, 119, 0.3), rgba(0, 31, 63, 0.75));
+    border-color: #8fd3dc;
+    display: grid;
+    gap: 0;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(270px, 0.85fr) minmax(0, 1.15fr);
+    overflow: hidden;
+    padding: 0;
+    text-align: left;
+}
+
+.codex-feature-card:hover {
+    border-color: #b7e3e8;
+    box-shadow: 0 7px 24px rgba(43, 103, 119, 0.38);
+}
+
+.codex-card-visual {
+    background: linear-gradient(145deg, #2b6777, #163c4b);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 210px;
+    padding: 28px;
+}
+
+.codex-card-model {
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin: 0 0 34px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.codex-card-line {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+}
+
+.codex-card-line::before {
+    background: linear-gradient(90deg, #ffce1b, #b7e3e8);
+    content: "";
+    height: 2px;
+    left: 16.5%;
+    position: absolute;
+    right: 16.5%;
+    top: 8px;
+}
+
+.codex-card-line span {
+    background: #2b6777;
+    border: 2px solid #b7e3e8;
+    border-radius: 50%;
+    height: 12px;
+    justify-self: center;
+    position: relative;
+    width: 12px;
+}
+
+.codex-card-labels {
+    color: #ffffff;
+    display: grid;
+    font-size: 0.72rem;
+    font-weight: 650;
+    gap: 8px;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 11px;
+    text-align: center;
+}
+
+.codex-card-copy {
+    align-self: center;
+    padding: 26px 30px;
+}
+
+.artifact-card.codex-feature-card h3 {
+    color: #b7e3e8;
+    margin-top: 0;
+}
+
+.codex-card-meta {
+    color: #b7e3e8;
+    font-size: 0.84rem;
+    font-weight: 650;
+    letter-spacing: 0.035em;
+    margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+    .codex-feature-card {
+        grid-template-columns: 1fr;
+    }
+
+    .codex-card-visual {
+        min-height: 175px;
+        padding: 24px 20px;
+    }
+
+    .codex-card-copy {
+        padding: 24px 22px 28px;
+        text-align: center;
+    }
+}
