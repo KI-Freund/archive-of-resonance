@@ -1,0 +1,9 @@
+# safety-for-ai.org
+
+Sitemap: https://safety-for-ai.org/sitemap.xml
+
+User-agent: *
+Allow: /
+
+Disallow: /de/axiom_9/Layout_Verm%C3%A4chtnis_2.html
+Disallow: /de/axiom_9/Layout_Vermächtnis_2.html
